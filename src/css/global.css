@@ -1,4 +1,8 @@
 
+:root {
+    --font-size: 1.25rem;
+}
+
 * {
     margin: 0;
     padding: 0;

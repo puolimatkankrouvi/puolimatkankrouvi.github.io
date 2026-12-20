@@ -1,15 +1,11 @@
----
-import { fontSize } from "../css/constants";
----
-
 <ul>
     <slot />
 </ul>
 
-<style define:vars={{ fontSize }}>
+<style>
     ul {
         list-style-type: none;
-        font-size: var(--fontSize);
+        font-size: var(--font-size);
         padding: 0;
     }
 </style>

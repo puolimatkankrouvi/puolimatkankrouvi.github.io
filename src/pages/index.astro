@@ -1,9 +1,7 @@
 ---
 import BaseLayout from "../layouts/baseLayout.astro"
 import List from "../components/List.astro";
-import "../css/global.css";
 
-import { fontSize } from "../css/constants";
 import Li from "../components/Li.astro";
 ---
 
@@ -16,13 +14,13 @@ import Li from "../components/Li.astro";
     </List>
 </BaseLayout>
 
-<style define:vars={{ fontSize }}>
+<style>
     a {
-        font-size: var(--fontSize);
+        font-size: var(--font-size);
     }
 
     p {
-        font-size: var(--fontSize);
+        font-size: var(--font-size);
         margin-bottom: 2rem;
     }
 </style>
